@@ -98,7 +98,7 @@ A research project exploring the Quantum Approximate Optimization Algorithm (QAO
 ## 📫 How to reach me
 
 - 📧 Email: **jayagovindp65@gmail.com**
-- 💼 LinkedIn: https://linkedin.com/in/jaya-govind-p
+- 💼 LinkedIn: https://www.linkedin.com/in/jaya-govind-p-47b32339b
 
 ---
 
